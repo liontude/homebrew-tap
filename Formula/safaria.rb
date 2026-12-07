@@ -2,27 +2,27 @@
 class Safaria < Formula
   desc "Find the AI models in your code and when they retire"
   homepage "https://safaria.com/cli"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/liontude/safaria-cli/releases/download/v0.6.0/safaria-darwin-arm64"
-      sha256 "a6cab16a0f00818610000670cb21efd56fbacfe36699134b51d2da37852e5ec7"
+      url "https://github.com/liontude/safaria-cli/releases/download/v0.7.0/safaria-darwin-arm64"
+      sha256 "f1d95746b5db336f6b5e070dce1faf46651e7b059932000fd2f4036d8ce99e2e"
     end
     on_intel do
-      url "https://github.com/liontude/safaria-cli/releases/download/v0.6.0/safaria-darwin-x64"
-      sha256 "7ff467e36cc3fda9f482121cd080f8b0cb7b95e6497035cd707ad8b38af8f2e0"
+      url "https://github.com/liontude/safaria-cli/releases/download/v0.7.0/safaria-darwin-x64"
+      sha256 "ca97f8624152039a919c084a81b4e8d9ef7d61f9ed4526ac251b2d1495ae1924"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liontude/safaria-cli/releases/download/v0.6.0/safaria-linux-arm64"
-      sha256 "98a0d5437efff13ece365e2d8bda7bc3227cb29c8a8c36fd32a312a0b4841aae"
+      url "https://github.com/liontude/safaria-cli/releases/download/v0.7.0/safaria-linux-arm64"
+      sha256 "7ba9eb56098baae7f3801b34f68c63d329c8eb2550ab4e5d86e5bbb5956b9616"
     end
     on_intel do
-      url "https://github.com/liontude/safaria-cli/releases/download/v0.6.0/safaria-linux-x64"
-      sha256 "344fd842a18f95334fd83f191d5fe7f4a99402f7b66d6ebd151dec65f9ac6a76"
+      url "https://github.com/liontude/safaria-cli/releases/download/v0.7.0/safaria-linux-x64"
+      sha256 "21e73bb7e8fa31487f13b487a20cb2051be26b74db86ca54ae39c24ac10301e5"
     end
   end
 
